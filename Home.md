@@ -13,6 +13,11 @@ https://cheatography.com/davechild/cheat-sheets/linux-command-line/
 
 ## Budget
 The use of snellius is not free. We have a limited computational hours that we can use for a year. The budget is deducted by the duration you used in the job submission. The time your commands took on the interactive terminal is not deducted. This is why it is important to learn about job submissions, and ask a professional before submitting your first couple of jobs. You can run ````accinfo```` and ```accuse``` commands to see account info and who used how much of the budget.
+## Folder structure
+
+What is often suggested is project based structure. However in many cases the data you collected or downloaded will be used by more than that project or by others doing other projects in the group. This is why I suggest dataype based structure: for example summary statistics, This can co-exist with project_name based folders by the way. MEaning you dont have to have a datatype folderif that data is specific to that project. You can still have the project folder where you run your analyses and have your intermediate data, but this dta will be used as a symbolic link to the actual data folder. 
+![image](https://github.com/izeler/beginner_essentials_snellius/assets/80532023/dce83309-28c1-47b3-b4a9-becb89bb49e8)
+
 
 ## R & Python
 Using programs like R and python on snellius requires us to load a specific module so that the environment for that program to run is created. This is done by command:
