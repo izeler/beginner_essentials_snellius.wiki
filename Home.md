@@ -53,7 +53,11 @@ Job scripts start with !/bin/bash line to inform the computer that it is bash la
 In the time flag it is also possible to indicate the amount of days with dd-hh:mm:ss. Therefore be careful that you do not use hh-mm:ss for example because the amount of hours would then be translated into days due to ‘-’.
 See the link above to find out about convenient slurm commands to control/view your jobs
 Convenient SLURM Commands – FASRC DOCS (harvard.edu)
-## Group folder
+## Group folder / project space
+
+Since students(master’s, bachelor’s) tend to stay for short periods of time, it is FAIRer not to give writing rights to student in the project space. When students leave the folders owned by them may become unusable.
+The contact person of the project space can  transfer this data from scratch into the project space. This way the owner is the contact person who is in charge of the data.
+
 
 The group folder is structured so that it does not become a mess in the future. Therefore please do not make a directory in the group folder for test data during intermediate data analyses or to transfer someone data. 
 If you need to send some colleague data or file, please copy-paste them into a folder you create in the scratch since scratch folders will accessible by you and your colleague assuming they have snellius account.
@@ -165,9 +169,5 @@ In the case of using/ downloading data from elsewhere,
 * In the case of using a web interfaced software for intermediate data include all the parameters of the software. 
 * When reformatting include the command used. (e.g. awk, sed, gsub or combinations with regex). Often re-formatting is re-used, hence this saves a lot of time.
 
-## Project space
-
-Students(master’s, bachelor’s) not allowed to write, since their snellius account and hence the data owned by them may become unusable.
-The contact person of the project space can  transfer this data from scratch/shared/<yourtmpdir> into the project space. This way the owner is the contact person who is in charge of the data.
 
 
