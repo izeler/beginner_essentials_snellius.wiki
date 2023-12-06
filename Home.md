@@ -17,6 +17,7 @@ The use of snellius is not free. We have a limited computational hours that we c
 
 What is often suggested is project based structure. However in many cases the data you collected or downloaded will be used by more than that project or by others doing other projects in the group. This is why I suggest dataype based structure: for example summary statistics, This can co-exist with project_name based folders by the way. MEaning you dont have to have a datatype folderif that data is specific to that project. You can still have the project folder where you run your analyses and have your intermediate data, but this dta will be used as a symbolic link to the actual data folder. 
 ![image](https://github.com/izeler/beginner_essentials_snellius/assets/80532023/dce83309-28c1-47b3-b4a9-becb89bb49e8)
+![image](https://github.com/izeler/beginner_essentials_snellius/assets/80532023/0f7a98a0-1655-4418-8fd6-96abdeb1f5f2)
 
 
 ## R & Python
