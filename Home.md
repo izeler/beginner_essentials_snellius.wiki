@@ -65,7 +65,7 @@ You can also benefit from scratch folder for job submissions as it is faster. Re
 https://servicedesk.surf.nl/wiki/display/WIKI/Copy+input+data+to+scratch
 
 
- - Making a symbolic link
+## Making a symbolic link
 As a general rule, the data that will be used by many people should be stored in group folder and be used from there. Symbolic links to the group folder makes is easier to use the data from the group folder.
 ```bash  
 ln -s [OPTIONS] FILE LINK
