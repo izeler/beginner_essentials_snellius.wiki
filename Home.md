@@ -20,8 +20,8 @@ module load <modulename>
     
 For example:
 ```
-module load 2021 
-module load R/4.1.0-foss-2021a
+module load 2022
+module load R/4.1.0-foss-2022a
 ```
 
 Below are the links from Surfsara wiki page showing which modules you have to load in your interactive terminal before using R and python. 
