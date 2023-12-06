@@ -59,13 +59,11 @@ The group folder is structured so that it does not become a mess in the future. 
 If you need to send some colleague data or file, please copy-paste them into a folder you create in the scratch since scratch folders will accessible by you and your colleague assuming they have snellius account.
 For example:
 ```
-cd /gpfs/scratch1/shared
-mkdir </dirname>
-cp path/to/the/file.txt /gpfs/scratch1/shared/dirname
+cp path/to/the/file.txt $TMPDIR
 ```
+You can also benefit from scratch folder for job submissions as it is faster. Read more here:
+https://servicedesk.surf.nl/wiki/display/WIKI/Copy+input+data+to+scratch
 
-Now others can copy paste this file.txt to their home folder.
-In group folder you may see a README file almost in every folder. Any adjustments made to the files of that folder needs to be written in the readme file. This is crucial for data sharing or future use of the data to keep track instead of relying on our memory(usually does not work). README files make data analysis reproducible and time-saving. You should also create readme files for the files in your home folder, both to save your future-self some time and for others that may ask your files from you in the future. 
 
  - Making a symbolic link
 As a general rule, the data that will be used by many people should be stored in group folder and be used from there. Symbolic links to the group folder makes is easier to use the data from the group folder.
