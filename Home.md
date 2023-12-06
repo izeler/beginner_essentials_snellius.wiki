@@ -21,7 +21,7 @@ module load <modulename>
 For example:
 ```
 module load 2022
-module load R/4.1.0-foss-2022a
+module load Python/3.10.4-GCCcore-11.3.0
 ```
 
 Below are the links from Surfsara wiki page showing which modules you have to load in your interactive terminal before using R and python. 
